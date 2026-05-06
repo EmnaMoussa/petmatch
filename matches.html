@@ -1,0 +1,95 @@
+<html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="description" content="PetMatch - Vos matches">
+  <title>PetMatch 🐾 — Mes Matches</title>
+  <link rel="stylesheet" href="style.css?v=20260505">
+</head>
+<body>
+
+  <header>
+    <div><h1>PetMatch 🐾</h1></div>
+    <div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="swipe.html">Swipe</a></li>
+          <li><a href="matches.html" class="active">Matches<span class="notif-badge">3</span></a></li>
+          <li><a href="chat.html">Chat</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="header-auth">
+      <a href="login.html" class="btn-outline">Connexion</a>
+      <a href="signup.html" class="btn-primary">S'inscrire</a>
+    </div>
+  </header>
+  <section>
+    <h2>Mes Matches 🎉</h2>
+    <p>
+      Ces animaux ont liké le profil de votre animal en retour !
+    </p>
+
+    <div id="liste-matches">
+
+      <div>
+        <img src="chat1.webp" alt="Luna">
+        <div>
+          <h4>Luna 🐶</h4>
+          <p>Labrador · 3 ans · Tunis</p>
+          <p class="match-date">Match le 20 mars 2025</p>
+          <a href="chat.html?match=2">💬 Chatter</a>
+        </div>
+      </div>
+
+      <div>
+        <img src="chat2.jpg" alt="Max">
+        <div>
+          <h4>Max 🐶</h4>
+          <p>Rottweiler · 2 ans · Sfax</p>
+          <p>Match le 27 mars 2025</p>
+          <a href="chat.html?match=1">💬 Chatter</a>
+        </div>
+      </div>
+
+      <div>
+        <img src="chat3.webp" alt="Coco">
+        <div>
+          <h4>Coco 🦜</h4>
+          <p>Perroquet · 1 an · Sousse</p>
+          <p>Match le 22 février 2026</p>
+          <a href="chat.html?match=3">💬 Chatter</a>
+        </div>
+      </div>
+
+      <div>
+        <img src="match.webp" alt="Simba">
+        <div>
+          <h4>Simba 🐱</h4>
+          <p>Maine Coon · 2 ans · Bizerte</p>
+          <p class="match-date">Match le 26 avril 2025</p>
+          <a href="chat.html?match=4">💬 Chatter</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="msg-aucun-match" style="display:none; text-align:center; padding:30px;">
+       Tu n'as pas encore de matches. 
+      <a href="swipe.html">Continuer à swiper 💛</a>
+    </div>
+
+  </section>
+
+  <footer>
+    <div>Adoptez, aimez, protégez — PetMatch 🐾</div>
+    <div>
+      <a href="conseil.html">Conseils</a>
+      <a href="confidentialite.html">Confidentialité</a>
+      <a href="contact.html">Nous Contacter</a>
+    </div>
+    <div><p id="footer-annee"></p></div>
+  </footer>
+<script src="main.js"></script>
+<script src="matches.js"></script>
+</body>
+</html>

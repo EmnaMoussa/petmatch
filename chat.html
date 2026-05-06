@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="PetGram - Chat avec les propriétaires de vos matches">
+    <title>PetMatch 🐾 — Chat</title>
+    <link rel="stylesheet" href="style.css?v=20260505">
+    <link rel="stylesheet" href="chatstyle.css?v=20260505-chat2">
+
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <h1>PetMatch   🐾</h1>
+        </div>
+        <div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="profil.html">Profil</a></li>
+                    <li><a href="swipe.html">Swipe</a></li>
+                    <li><a href="matches.html">Matches<span class="notif-badge">3</span></a></li>
+                    <li><a href="chat.html">Chat</a></li>
+                </ul>
+            </nav>
+        </div>
+    <div class="header-auth">
+      <a href="login.html" class="btn-outline">Connexion</a>
+      <a href="signup.html" class="btn-primary">S'inscrire</a>
+    </div>
+    </header>
+
+<section>
+  <div id="chat-container">
+
+    <div id="colonne-gauche">
+      <h2>Messages</h2>
+
+      <div class="contact conv-item" data-id="luna" onclick="ouvrirConversation('luna')">
+        <img src="chat1.webp" alt="luna">
+        <div>
+          <h5>Luna 🐶</h5>
+          <p>Ce week-end au parc ? 🌳</p>
+        </div>
+      </div>
+
+      <div class="contact conv-item" data-id="max" onclick="ouvrirConversation('max')">
+        <img src="chat2.jpg" alt="max">
+        <div>
+          <h5>Max 🐶</h5>
+          <p>Max a l'air adorable ! 🐶</p>
+        </div>
+      </div>
+
+      <div class="contact conv-item" data-id="coco" onclick="ouvrirConversation('coco')">
+        <img src="chat3.webp" alt="coco">
+        <div>
+          <h5>Coco 🦜</h5>
+          <p>Coco dit "bonjour"</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div id="colonne-droite">
+
+      <div id="chat-header">
+        <img id="conv-avatar" src="chat1.webp" alt="luna">
+        <div>
+          <h3 id="conv-nom">Luna</h3>
+          <p id="conv-sous-titre">Ce week-end au parc ?</p>
+        </div>
+      </div>
+
+      <div id="zone-messages"></div>
+        
+      <div id="chat-input">
+          <form id="formMessage" style="display:flex; gap:0.5rem; width:100%;">
+            <input id="champMessage" type="text" placeholder="Écrire un message...">
+            <button type="submit">Envoyer</button>
+          </form>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+    <footer>
+        <div>Adoptez, aimez, protégez — PetGram 🐾</div>
+        <div>
+            <a href="conseil.html">Conseils</a>
+            <a href="confidentialite.html">Confidentialité</a>
+            <a href="contact.html">Nous Contacter</a>
+        </div>
+        <p id="footer-annee"></p>
+    </footer>
+<script src="main.js"></script>
+<script src="chat.js"></script>
+</body>
+
+</html>

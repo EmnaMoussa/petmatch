@@ -1,0 +1,57 @@
+.hero h2 {
+    max-width: 780px;
+    font-size: clamp(2.1rem, 5vw, 4rem);
+    line-height: 1.05;
+    margin-bottom: 1.25rem;
+    color: var(--primary-dark);
+}
+
+.features {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    flex: 1 1 220px;
+    background: var(--bg-card);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.feature-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+
+.feature-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    color: var(--text);
+    margin-bottom: .75rem;
+}
+
+.feature-card p {
+    font-size: .9rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+    max-width: 600px;
+}
+.hero img {
+    width: 100%;
+    height: min(350px, 45vw);
+    min-height: 220px;
+    object-fit: cover;
+    border-radius: var(--radius);
+    margin-bottom: 2rem;
+}
